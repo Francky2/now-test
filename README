@@ -1,0 +1,45 @@
+Etape pour exécuter le code :
+
+- Cloner le projet dans le dossier serveur web (htdocs pour XAMPP)
+- Créer la base de données (matchmaking )
+- Importer la base de donnée qui se trouve dans le dossier DB du projet  dans un SGBD
+- Configurer le fichier config.php avec les informations d'accès à votre base de donnée
+
+    Exemple :
+
+    * $host = 'localhost';
+    * $db   = 'matchmaking';
+    * $user = 'root';
+    * $pass = '';
+
+- Ouvrir le projet dans le navigateur
+
+    * http://localhost/test_now_13-09-2025/INDEX.PHP
+
+- Technologies utilisées
+
+    * PHP (7.4+ recommandé)
+
+    * MySQL 
+
+    * PDO pour la connexion sécurisée à la base
+
+    * HTML pour l’interface simple
+
+    * Serveur local : XAMPP  (Apache + MySQL)
+
+
+- Fonctionnalités
+
+    * Ajoute des tuteurs avec leur : nom, matières, niveaux, disponibilités.
+
+    * Ajoute des élèves avec leur: nom, matière, niveau, disponibilités.
+
+    * Calcul automatique des créneaux communs et du score de compatibilité.
+
+    * Gestion des disponibilités avec checkbox pour chaque jour et horaire.
+
+    * Tri des tuteurs par score décroissant pour chaque élève.
+
+    Amelioration
+    * DESIGN (BOOSTRAP)
